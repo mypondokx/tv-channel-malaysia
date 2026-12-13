@@ -9,3 +9,7 @@ https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3
 https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5
 #EXTINF:-1 group-title="Malaysia",Maah TV
 https://hls.maahtv.live/hls/stream.m3u8
+#EXTINF:-1 group-title="Media Prima (Ujian)" tvg-id="TV3" tvg-chno="103",TV3
+https://tonton-live-switch-ssar.akamaized.net/stream-tv3/master.m3u8?bpkio_serviceid=6c0958d82a830a02ca0936d9cfab8311
+#EXTINF:-1 group-title="Media Prima (Ujian)" tvg-id="TV9" tvg-chno="109",TV9
+https://tonton-live-switch-ssar.akamaized.net/stream-tv9/master.m3u8?bpkio_serviceid=6c0958d82a830a02c91ce241c1aad7d5
